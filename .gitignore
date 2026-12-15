@@ -1,0 +1,13 @@
+# Keep private inbox triage, billing ledgers, and personal briefings out of git
+ops/inbox/
+ops/finance/
+ops/briefings/
+
+# Secrets & local environment files
+.env
+.env.*
+!.env.example
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
