@@ -1,0 +1,247 @@
+{
+  "createProject": {
+    "sourceType": "script",
+    "sourceTitle": "Antigravity Employee Agents: Hire an AI Chief of Staff and 3 Bots",
+    "contentAngle": "tool_overview",
+    "sourceUrl": "https://geekatyourspot.com"
+  },
+  "upsertStoryboard": {
+    "expectedVersion": 1,
+    "title": "Antigravity Employee Agents: Hire an AI Chief of Staff and 3 Bots",
+    "description": "Learn how small businesses and solo founders can build an AI Chief of Staff and three specialized employee agents inside Google Antigravity. In this step by step training from Geek @ Your Spot LLC, you will set up an Inbox and Admin Bot, a Money and Subscriptions Bot, and a Social Media and Marketing Bot with strict draft only safety guardrails and scheduled automations.\n\nCompanion Starter Kit and Prompts: https://github.com/jmartinemployment/geek-at-your-spot-agents\nFree Small Business AI Assessment: https://geekatyourspot.com",
+    "tags": [
+      "Google Antigravity",
+      "Antigravity Employee Agents",
+      "AI Agents for Small Businesses",
+      "AI Chief of Staff",
+      "Small Business AI Automation",
+      "Geek At Your Spot"
+    ],
+    "voiceId": "am_mark",
+    "canvasColor": "#0b162a",
+    "aspectRatio": "16:9",
+    "fps": 24,
+    "projectStatus": "storyboard_ready",
+    "scenes": [
+      {
+        "sceneId": "scene-01-intro",
+        "chapterTitle": "Antigravity Employee Agents",
+        "titleOverlay": "Hire an AI Chief of Staff and 3 Bots in Google Antigravity",
+        "visualPreset": "logo_intro",
+        "narrationText": "Running a small business by yourself means wearing every hat at once. Your inbox piles up, forgotten software subscriptions drain your budget, and you never have enough hours to post educational content online. Today, I am going to show you how to build Antigravity Employee Agents inside Google Antigravity, so you can try AI without betting your entire business on it.",
+        "layers": [
+          {
+            "kind": "callout",
+            "text": "Free AI Training for Small Businesses"
+          }
+        ],
+        "shortCandidate": true,
+        "shortHookHint": "Running a small business solo? Here is how to hire 4 AI employees in Google Antigravity without betting the business.",
+        "estimatedDurationMs": 22000
+      },
+      {
+        "sceneId": "scene-02-problem",
+        "chapterTitle": "The Solo Founder Bottleneck",
+        "titleOverlay": "Why One Generic Chat Window Fails Small Businesses",
+        "visualPreset": "mascot_explainer",
+        "narrationText": "Most people treat AI like a single cluttered chat window where they paste random prompts and hope for the best. Every time you close that chat, the AI forgets your brand voice, your safety boundaries, and your daily workflow. Real small businesses need clear roles, repeatable checklists, and strict human approval before anything leaves the building.",
+        "layers": [
+          {
+            "kind": "callout",
+            "text": "Messy Inboxes: Important client messages hide underneath newsletters and noise."
+          },
+          {
+            "kind": "callout",
+            "text": "Subscription Creep: Unused tools auto renew quietly every single month."
+          },
+          {
+            "kind": "callout",
+            "text": "Zero Content Time: Manual research steals the hours needed to reach local customers."
+          }
+        ],
+        "shortCandidate": false,
+        "estimatedDurationMs": 24000
+      },
+      {
+        "sceneId": "scene-03-why-antigravity",
+        "chapterTitle": "Why Google Antigravity",
+        "titleOverlay": "Single Chat Window vs. Antigravity Employee Agents",
+        "visualPreset": "comparison_card",
+        "narrationText": "Google Antigravity solves this by letting you define real, file backed custom agents inside your workspace. Instead of repeating yourself in one generic prompt, you give every employee its own job description, its own scoped skill runbook, and a built in schedule. Even better, you can talk directly to any employee or let your Chief of Staff delegate work to them in parallel.",
+        "layers": [
+          {
+            "kind": "callout",
+            "text": "Single Chat: Repeats brand rules every turn, mixes unrelated tasks, and stops working when you close the window."
+          },
+          {
+            "kind": "callout",
+            "text": "Antigravity Employees: Shared AGENTS.md guardrails, scoped SKILL.md runbooks, dual mode custom agents, and scheduled automations."
+          }
+        ],
+        "shortCandidate": true,
+        "shortHookHint": "Stop using one messy AI chat window. Here is how Antigravity turns Markdown files into a real AI org chart.",
+        "estimatedDurationMs": 26000
+      },
+      {
+        "sceneId": "scene-04-chief-of-staff",
+        "chapterTitle": "Step 1: Hire Your Chief of Staff",
+        "titleOverlay": "Interview First, Build Bots Second",
+        "visualPreset": "feature_callout",
+        "narrationText": "Step one is hiring your Chief of Staff before you create a single automation. Tell Antigravity to interview you one question at a time about your work, your long term goals, and your biggest weekly problems. Because the Chief of Staff learns your exact bottlenecks first, it recommends two to three custom bots tailored to your real business instead of generic templates.",
+        "layers": [
+          {
+            "kind": "callout",
+            "text": "One Question at a Time: Cover revenue model, weekly bottlenecks, and 90 day goals."
+          },
+          {
+            "kind": "callout",
+            "text": "Dual Mode Agent: Set mainAgent and subagent to true in chief-of-staff.md."
+          },
+          {
+            "kind": "callout",
+            "text": "Long Term Mandate: Protect founder time and keep audience growth moving every week."
+          }
+        ],
+        "shortCandidate": false,
+        "estimatedDurationMs": 26000
+      },
+      {
+        "sceneId": "scene-05-guardrails",
+        "chapterTitle": "Step 2: Your Employee Handbook",
+        "titleOverlay": "Draft Only Safety Guardrails in AGENTS.md",
+        "visualPreset": "feature_callout",
+        "narrationText": "Before any employee starts working, create a root AGENTS.md file that acts as your company handbook. This file locks in your plain English brand voice and sets non negotiable safety rules across every agent. Rule number one is simple: never send an email, publish a social post, cancel a subscription, or pay a bill without explicit founder approval.",
+        "layers": [
+          {
+            "kind": "callout",
+            "text": "Draft Only Outbound: Every reply and social post waits for your review."
+          },
+          {
+            "kind": "callout",
+            "text": "No Fabricated Facts: Every bill, renewal date, and service claim must cite a real source."
+          },
+          {
+            "kind": "callout",
+            "text": "Privacy Protection: Keep private inbox reports and billing ledgers ignored in Git."
+          }
+        ],
+        "shortCandidate": true,
+        "shortHookHint": "Rule number one for small business AI agents: strict draft only guardrails in AGENTS.md so nothing sends without you.",
+        "estimatedDurationMs": 25000
+      },
+      {
+        "sceneId": "scene-06-inbox-and-money",
+        "chapterTitle": "Step 3: Inbox and Money Bots",
+        "titleOverlay": "Zero Stress Triage and Subscription Radar",
+        "visualPreset": "feature_callout",
+        "narrationText": "Next, connect your Gmail plugin and hire your first two operational specialists. Your Inbox and Admin Bot scans the last fourteen days, separates waiting clients from newsletter noise, and writes clean reply drafts for your approval. Your Money and Subscriptions Bot searches receipts and renewal notices to build a complete subscription ledger, alerting you before any renewal hits your card.",
+        "layers": [
+          {
+            "kind": "callout",
+            "text": "Inbox and Admin Bot: Flags urgent client threads and saves approval ready reply drafts."
+          },
+          {
+            "kind": "callout",
+            "text": "Money and Subscriptions Bot: Builds a Markdown and CSV ledger of every recurring tool."
+          },
+          {
+            "kind": "callout",
+            "text": "Scoped Skills: Dedicated inbox-triage and subscription-audit runbooks prevent context bloat."
+          }
+        ],
+        "shortCandidate": false,
+        "estimatedDurationMs": 27000
+      },
+      {
+        "sceneId": "scene-07-social-marketing",
+        "chapterTitle": "Step 4: Social Media Bot",
+        "titleOverlay": "Turn Your Website Use Cases Into a Week of Education",
+        "visualPreset": "feature_callout",
+        "narrationText": "Your third hire is the Social Media and Marketing Bot, built to help local small businesses find you on Instagram, Facebook, LinkedIn, and YouTube. Its first task reads your real service use cases directly from your website, covering accounting, marketing, and front desk operations. In minutes, it drafts a full seven day educational content calendar tailored to each platform, ready for your sign off.",
+        "layers": [
+          {
+            "kind": "callout",
+            "text": "Grounded in Real Services: Pulls verified Accounting, Marketing, and Operations use cases."
+          },
+          {
+            "kind": "callout",
+            "text": "Platform Native Drafts: Tailors formats for LinkedIn, Instagram, Facebook, and YouTube."
+          },
+          {
+            "kind": "callout",
+            "text": "Educational Tone: Teaches practical low risk pilots instead of pushy sales hype."
+          }
+        ],
+        "shortCandidate": false,
+        "estimatedDurationMs": 26000
+      },
+      {
+        "sceneId": "scene-08-automations",
+        "chapterTitle": "Step 5: Scheduled Automations",
+        "titleOverlay": "Put Your Team on a Weekly Rhythm With /automation",
+        "visualPreset": "mascot_explainer",
+        "narrationText": "Finally, use Antigravity's built in automation command to give each employee a standing weekly schedule. Set your Inbox Bot for weekday mornings at eight, your Money Bot for Monday renewal checks, and your Social Bot for Friday content planning. Every new automation starts paused until you review its exact permissions and flip it on, keeping you firmly in control.",
+        "layers": [
+          {
+            "kind": "callout",
+            "text": "Weekday 8 AM: Inbox and Admin Bot prepares your waiting client brief."
+          },
+          {
+            "kind": "callout",
+            "text": "Monday 8:30 AM: Money Bot flags renewals due within the next 14 days."
+          },
+          {
+            "kind": "callout",
+            "text": "Friday 9 AM: Social Bot queues next week's educational posts for review."
+          }
+        ],
+        "shortCandidate": false,
+        "estimatedDurationMs": 25000
+      },
+      {
+        "sceneId": "scene-09-outro",
+        "chapterTitle": "Clone the Starter Kit",
+        "titleOverlay": "Start Building Your Antigravity Employee Agents Today",
+        "visualPreset": "cta_outro",
+        "narrationText": "You can clone our complete public starter kit from GitHub using the link in the description, paste the Chief of Staff interview prompt into Antigravity, and design your own AI team in five minutes. If you want help planning a low risk AI pilot for your small business, visit geekatyourspot.com to schedule your free AI assessment. Subscribe for more practical Antigravity builds every week.",
+        "layers": [
+          {
+            "kind": "callout",
+            "text": "Free Starter Kit: github.com/jmartinemployment/geek-at-your-spot-agents"
+          },
+          {
+            "kind": "callout",
+            "text": "Free AI Assessment: geekatyourspot.com"
+          }
+        ],
+        "shortCandidate": false,
+        "estimatedDurationMs": 24000
+      }
+    ]
+  },
+  "youTubeDraft": {
+    "privacy": "unlisted",
+    "madeForKids": false,
+    "alteredContent": true,
+    "title": "Antigravity Employee Agents: Hire an AI Chief of Staff and 3 Bots",
+    "description": "Stop drowning in solo small business admin work and stop treating AI like one messy chat window.\n\nIn this free step by step training from Geek @ Your Spot LLC, you will build four Antigravity Employee Agents inside Google Antigravity: a Chief of Staff that interviews you one question at a time, an Inbox and Admin Bot, a Money and Subscriptions Bot, and a Social Media and Marketing Bot with strict draft only safety guardrails and scheduled automations.\n\nCompanion Starter Kit and Copy Paste Prompts: https://github.com/jmartinemployment/geek-at-your-spot-agents\nFree Small Business AI Assessment: https://geekatyourspot.com\n\nCHAPTERS\n00:00 Antigravity Employee Agents Intro\n00:22 The Solo Founder Bottleneck\n00:46 Why Google Antigravity Beats One Generic Chat\n01:12 Step 1: Hire Your Chief of Staff\n01:38 Step 2: Draft Only Guardrails in AGENTS.md\n02:03 Step 3: Inbox and Money Bots\n02:30 Step 4: Social Media and Marketing Bot\n02:56 Step 5: Scheduled /automation Rhythm\n03:21 Clone the Free Starter Kit",
+    "tags": [
+      "Google Antigravity",
+      "Antigravity Employee Agents",
+      "AI Agents",
+      "Small Business AI",
+      "AI Chief of Staff",
+      "AI Automation",
+      "Geek At Your Spot"
+    ]
+  },
+  "shortDrafts": {
+    "platforms": [
+      "youtube",
+      "instagram",
+      "facebook",
+      "linkedin"
+    ],
+    "ctaText": "Grab the free starter kit at geekatyourspot.com"
+  }
+}
