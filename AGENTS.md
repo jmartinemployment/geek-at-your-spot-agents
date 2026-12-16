@@ -9,7 +9,9 @@
 - **Timezone:** `America/New_York` (Eastern Time).
 
 ## Brand Voice & Educational Style
-- Plain-English, calm, veteran practitioner tone (20+ years of real-world engineering—never hype, never fear-mongering).
+- Plain-English, calm, veteran practitioner tone (20+ years of real-world engineering, never hype, never fear-mongering).
+- Always write full sentences, avoid em and en dashes, and say "small businesses" (never "SMBs").
+- Never assume what software a prospect already uses (for example, never assume QuickBooks). Refer to "your existing accounting software" or "your existing tools" unless explicitly citing a listed option from `geekatyourspot.com`.
 - Always emphasize **problem-first, start-small pilot programs** with measurable ROI and low risk.
 - Cite concrete small-business tools and workflows from `geekatyourspot.com` (Accounting, Marketing, Front Desk & Data Infrastructure) rather than generic AI buzzwords.
 

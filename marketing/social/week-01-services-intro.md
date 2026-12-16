@@ -20,7 +20,7 @@ At **Geek @ Your Spot LLC**, every project starts with one rule: **try AI withou
 Here's the 4-step pilot framework we use with small businesses across South Florida (and remotely):
 1. **Pick ONE painful workflow** (not ten) and set a real KPI.
 2. **Check your data first**—messy spreadsheets and duplicate contacts break AI fast.
-3. **Choose tools that plug into what you already use** (QuickBooks, your CRM, your inbox)—factoring in setup time and real token/subscription costs.
+3. **Choose tools that plug into what you already use** (your accounting software, your CRM, your inbox), factoring in setup time and real token and subscription costs.
 4. **Run a small, measurable pilot** before scaling a single dollar further.
 
 You don't need a massive IT department to get real hours back every week. You just need one clean win.
@@ -29,9 +29,9 @@ Want a plain-English look at where your easiest first pilot is? Grab a Free AI A
 
 ### Instagram (5-Slide Carousel)
 - **Slide 1 (Cover):** You don't need to bet your business to use AI. *(Subtext: The 4-Step Small Business AI Pilot)*
-- **Slide 2:** Step 1 — Pick ONE bottleneck (missed calls, manual invoices, or inconsistent posting).
-- **Slide 3:** Step 2 — Clean the data first. Garbage in = expensive AI mistakes.
-- **Slide 4:** Step 3 — Plug into tools you already own (QuickBooks, CRM, email).
+- **Slide 2:** Step 1: Pick ONE bottleneck (missed calls, manual invoices, or inconsistent posting).
+- **Slide 3:** Step 2: Clean the data first. Garbage in leads to expensive AI mistakes.
+- **Slide 4:** Step 3: Plug into tools you already own (your accounting software, CRM, email).
 - **Slide 5 (CTA):** Step 4 — Measure ROI on a small pilot first. Link in bio for a Free AI Assessment at `geekatyourspot.com`.
 - **Caption:** Small business AI shouldn't feel like gambling. Start with one workflow, measure the hours saved, and build from there. Which task eats up most of your week—Accounting, Marketing, or Front Desk? Drop it below. `#SouthFloridaBusiness #SmallBusinessAI #MiamiBusiness #AIAutomation #GeekAtYourSpot`
 
@@ -96,7 +96,7 @@ AI in **Accounts Payable** isn't about replacing your accountant—it's about re
 - **Approval Workflows** (ApprovalMax, Melio, Ramp, Stampli) route bills to the right person without email-chain bottlenecks.
 - **Duplicate & Fraud Controls** flag suspicious charges *before* cash leaves your account.
 
-At Geek @ Your Spot LLC, we help small businesses pick the right tool for their existing QuickBooks setup—no bloated enterprise bill.
+At Geek @ Your Spot LLC, we help small businesses pick the right tool for their existing accounting setup, with no bloated enterprise bill.
 
 Explore the Accounting AI tools guide at `geekatyourspot.com`.
 
@@ -204,7 +204,7 @@ Turn tax season and cash-flow checks into just another Tuesday. Browse our curat
 - **Slide 3:** Automated invoice reminders → get paid faster without chasing clients (Chaserhq, Invoiced).
 - **Slide 4:** Real-time cash flow forecasting → spot crunches weeks early (Floatapp, Fathom).
 - **Slide 5:** Automated sales & payroll tax tracking → zero compliance surprises (TaxJar, Gusto, Rippling).
-- **Caption:** Good cash flow visibility takes the stress out of running a small business. Save this list for your next quarterly review—full guide at `geekatyourspot.com`. `#CashFlow #SmallBusinessFinance #TaxCompliance #QuickBooks #EntrepreneurTips`
+- **Caption:** Good cash flow visibility takes the stress out of running a small business. Save this list for your next quarterly review, and read the full guide at `geekatyourspot.com`. `#CashFlow #SmallBusinessFinance #TaxCompliance #AccountingAI #EntrepreneurTips`
 
 ### Facebook
 True or false: chasing late invoices is nobody's favorite part of owning a business.
